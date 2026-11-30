@@ -2,6 +2,7 @@
 #include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <time.h>
 
 typedef enum {
   ARG_OK = 0,
@@ -52,6 +53,8 @@ void print_arg_error(const char* name, ArgStatus status, const char* raw) {
       break;
   }
 }
+
+void print_month(int month, int year) { printf('=================='); }
 
 int main(int argc, char* argv[]) {
   int month = 11;
