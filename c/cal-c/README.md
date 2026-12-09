@@ -1,3 +1,11 @@
+## Getting started
+
+install c compiler
+
+
+
+## Command
+
 | command     | month   | year      |
 | ----------- | ------- | --------- |
 | cal         | current | current   |
